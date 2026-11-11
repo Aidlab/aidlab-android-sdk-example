@@ -1,4 +1,4 @@
-This repository is for developers who want to build publicly distributed applications integrating Aidlab and Aidmed One. The Android example demonstrates how to connect and pair with devices, helping you save time and accelerate development.
+This repository is for developers who want to build publicly distributed applications integrating Aidlab 2, Aidlab and Aidmed One. The Android example demonstrates how to connect and pair with devices, helping you save time and accelerate development.
 
 For answers to common questions about Aidlab, visit our [developer portal](https://www.aidlab.com/developer).
 
