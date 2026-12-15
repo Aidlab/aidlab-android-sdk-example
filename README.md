@@ -17,10 +17,3 @@ For answers to common questions about Aidlab, visit our [developer portal](https
 ## Build
 
 Open this repository directly in Android Studio or run `./gradlew build`.
-
-When developing the SDK from the Aidlab SDK monorepo, explicitly use the
-adjacent SDK sources with the following command.
-
-```bash
-./gradlew -PuseLocalAidlabSdk=true build
-```
