@@ -15,20 +15,19 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.Button
 import androidx.compose.material.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.MutableState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
-import com.aidlab.sdk.Device
+import com.aidlab.sdk.Discovery
 
 @Composable
 fun DeviceScanScreen(
-    isScanning: MutableState<Boolean>,
-    detectedDevices: List<Device>,
+    isScanning: Boolean,
+    detectedDevices: List<Discovery.AidlabResult>,
     onScanClick: () -> Unit,
     onStopScanClick: () -> Unit,
-    onDeviceClick: (Device) -> Unit,
+    onDeviceClick: (Discovery.AidlabResult) -> Unit,
 ) {
     Column(
         modifier =
@@ -53,15 +52,14 @@ fun DeviceScanScreen(
         ) {
             Button(
                 onClick = {
-                    if (isScanning.value) {
+                    if (isScanning) {
                         onStopScanClick()
                     } else {
                         onScanClick()
                     }
-                    isScanning.value = !isScanning.value
                 },
             ) {
-                Text(text = if (isScanning.value) "Stop Scan" else "Start Scan")
+                Text(text = if (isScanning) "Stop Scan" else "Start Scan")
             }
         }
     }

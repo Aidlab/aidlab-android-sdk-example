@@ -42,7 +42,7 @@ fun DeviceDetailsScreen(
                     .verticalScroll(rememberScrollState()),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            DeviceInfoCard(label = "Name", value = device.name.value)
+            DeviceInfoCard(label = "Name", value = device.name)
             DeviceInfoCard(label = "Address", value = device.address.value)
             DeviceInfoCard(label = "Firmware revision", value = device.firmwareRevision.value)
             DeviceInfoCard(label = "Hardware revision", value = device.hardwareRevision.value)

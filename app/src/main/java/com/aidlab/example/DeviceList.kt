@@ -14,13 +14,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
-import com.aidlab.sdk.Device
+import com.aidlab.sdk.Discovery
 import java.util.Locale
 
 @Composable
 fun DeviceListItem(
-    device: Device,
-    onDeviceClick: (Device) -> Unit,
+    device: Discovery.AidlabResult,
+    onDeviceClick: (Discovery.AidlabResult) -> Unit,
 ) {
     Card(
         modifier =
@@ -35,8 +35,8 @@ fun DeviceListItem(
         Column(
             modifier = Modifier.padding(16.dp),
         ) {
-            Text(text = device.name() ?: "Unknown Device", style = MaterialTheme.typography.h6)
-            Text(text = device.address().lowercase(Locale.ROOT), style = MaterialTheme.typography.body2)
+            Text(text = device.name ?: "Aidlab", style = MaterialTheme.typography.h6)
+            Text(text = device.address.lowercase(Locale.ROOT), style = MaterialTheme.typography.body2)
         }
     }
 }
